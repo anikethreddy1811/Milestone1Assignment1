@@ -1,0 +1,36 @@
+body { margin: 0; }
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 200px;
+    background: #0f1111;
+    height: 60px;
+    padding: 0 10px;
+    white-space: nowrap;
+    overflow: auto;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+#logo {
+    color: #f08804;
+    font-size: 25px;
+}
+
+button {
+    background: #f08804;
+    color: white;
+    border: none;
+}
+
+div {
+    margin: 20px;
+    width: 100px;
+    height: 100px;
+    background: green;
+    border-radius: 50%;
+}

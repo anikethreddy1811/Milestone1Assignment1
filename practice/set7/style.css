@@ -1,0 +1,17 @@
+div {
+    width: 100px;
+    height: 100px;
+    background: green;
+}
+
+@media (min-width: 300px) {
+    div { background: pink; }
+}
+
+@media (min-width: 400px) {
+    div { background: red; }
+}
+
+@media (width > 600px) {
+    div { background: blue; }
+}

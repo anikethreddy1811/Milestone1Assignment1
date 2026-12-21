@@ -1,0 +1,14 @@
+div {
+    margin: 100px auto;
+    height: 70px;
+    width: 70px;
+    border: 10px solid lightgray;
+    border-top-color: royalblue;
+    border-radius: 50%;
+    animation: spin 1s linear infinite; 
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}

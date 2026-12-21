@@ -1,0 +1,41 @@
+body { margin: 0; }
+nav {
+    display: flex;
+    align-items: center;
+    gap: min(13vw, 200px);
+    background: #0f1111;
+    height: 60px;
+    padding: 0 10px;
+    white-space: nowrap;
+    overflow: auto;
+}
+a {
+    color: white;
+    text-decoration: none;
+}
+#logo {
+    color: #f08804;
+    font-size: 25px;
+}
+button {
+    background: #f08804;
+    color: white;
+    border: none;
+}
+main { min-height: calc(100vh - 110px); }
+div {
+    display: inline-block;
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    margin: 10px;
+}
+#one { background: rgba(255,0,0,0.5); }
+#two { background: rgba(0,180,80,0.5); }
+#three { background: rgba(0,100,255,0.5); }
+footer {
+    background: #0f1111;
+    color: white;
+    text-align: center;
+    line-height: 50px;
+}

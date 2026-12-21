@@ -1,0 +1,21 @@
+ul {
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+    padding: 0;
+}
+
+#outer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: lightblue;
+    height: 250px;
+    width: 250px;
+}
+
+#inner {
+    background: navy;
+    height: 80px;
+    width: 80px;
+}

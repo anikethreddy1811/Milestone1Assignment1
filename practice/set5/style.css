@@ -1,0 +1,18 @@
+p {
+    max-width: 600px;
+    font-size: 20px;
+    line-height: 1.7;
+}
+
+div {
+    position: fixed;
+    right: 0;
+    top: 30%;
+    z-index: 1;
+    width: 160px;
+    height: 160px;
+    background: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Hong_Kong_Okra_Aug_25_2012.JPG/1920px-Hong_Kong_Okra_Aug_25_2012.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail") center/cover;
+    text-align: center;
+    line-height: 80px;
+    font-size: 22px;
+}
